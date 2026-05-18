@@ -1,8 +1,7 @@
-# RAG2 - Self-RAG System with Cloud/Local Dual Mode
+
+Currently is in construction. Belows are wrote by AI. For now is just a RAG waiting for use.
 
 A production-grade Self-RAG (Retrieval-Augmented Generation) system with seamless cloud/local mode switching, built with LangGraph and LangChain.
-
-## 🎯 Key Features
 
 - **Dual Mode Support**: Instantly switch between Cloud (OpenAI GPT-4o) and Local (Ollama) backends
 - **Self-RAG Logic**: Automatic retrieval → generation → grading → query rewriting loop
@@ -11,7 +10,7 @@ A production-grade Self-RAG (Retrieval-Augmented Generation) system with seamles
 - **Health Checks**: Automatic validation of Ollama service and model availability
 - **Zero Business Logic Changes**: Switch modes without modifying any code
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 RAG2/
